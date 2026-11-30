@@ -50,6 +50,7 @@ I have started Solving DSA Questions Again ! :)
 | [1331-rank-transform-of-an-array](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1340-jump-game-v](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/1340-jump-game-v/) | Hard |
 | [1345-jump-game-iv](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/1345-jump-game-iv/) | Hard |
+| [1357-apply-discount-every-n-orders](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1386-cinema-seat-allocation](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/1391-check-if-there-is-a-valid-path-in-a-grid/) | Medium |
 | [1406-stone-game-iii](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/1406-stone-game-iii/) | Hard |
@@ -521,6 +522,7 @@ I have started Solving DSA Questions Again ! :)
 | [1331-rank-transform-of-an-array](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1345-jump-game-iv](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/1345-jump-game-iv/) | Hard |
 | [1348-tweet-counts-per-frequency](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/1348-tweet-counts-per-frequency/) | Medium |
+| [1357-apply-discount-every-n-orders](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [1386-cinema-seat-allocation](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
@@ -869,6 +871,7 @@ I have started Solving DSA Questions Again ! :)
 | ------- | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [1348-tweet-counts-per-frequency](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/1348-tweet-counts-per-frequency/) | Medium |
+| [1357-apply-discount-every-n-orders](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1622-fancy-sequence](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/1622-fancy-sequence/) | Hard |
 | [2069-walking-robot-simulation-ii](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/2069-walking-robot-simulation-ii/) | Medium |
 ## Segment Tree
