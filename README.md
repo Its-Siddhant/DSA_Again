@@ -186,6 +186,7 @@ I have started Solving DSA Questions Again ! :)
 | [3903-smallest-stable-index-i](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3904-smallest-stable-index-ii/) | Medium |
 | [3934-smallest-unique-subarray](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3934-smallest-unique-subarray/) | Hard |
+| [4065-rearrange-array-by-removing-distinct-values](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -389,6 +390,7 @@ I have started Solving DSA Questions Again ! :)
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3653-xor-after-range-multiplication-queries-i/) | Medium |
 | [3838-weighted-word-mapping](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [4065-rearrange-array-by-removing-distinct-values](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -562,6 +564,7 @@ I have started Solving DSA Questions Again ! :)
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3739-count-subarrays-with-majority-element-ii/) | Hard |
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3761-minimum-absolute-distance-between-mirror-pairs/) | Medium |
 | [3934-smallest-unique-subarray](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3934-smallest-unique-subarray/) | Hard |
+| [4065-rearrange-array-by-removing-distinct-values](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -578,6 +581,7 @@ I have started Solving DSA Questions Again ! :)
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3518-smallest-palindromic-rearrangement-ii/) | Hard |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
+| [4065-rearrange-array-by-removing-distinct-values](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -701,6 +705,7 @@ I have started Solving DSA Questions Again ! :)
 | [3620-network-recovery-pathways](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3620-network-recovery-pathways/) | Hard |
 | [3691-maximum-total-subarray-value-ii](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3691-maximum-total-subarray-value-ii/) | Hard |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
+| [4065-rearrange-array-by-removing-distinct-values](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
 ## Shortest Path
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -934,6 +939,7 @@ I have started Solving DSA Questions Again ! :)
 | [3727-maximum-alternating-sum-of-squares](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3731-find-missing-elements](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3731-find-missing-elements/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [4065-rearrange-array-by-removing-distinct-values](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
 ## Bucket Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -948,6 +954,7 @@ I have started Solving DSA Questions Again ! :)
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/) | Medium |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
+| [4065-rearrange-array-by-removing-distinct-values](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
 ## Combinatorics
 | Problem Name | Difficulty |
 | ------- | ------- |
