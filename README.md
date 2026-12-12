@@ -175,6 +175,7 @@ I have started Solving DSA Questions Again ! :)
 | [3718-smallest-missing-multiple-of-k](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3731-find-missing-elements](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3731-find-missing-elements/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3739-count-subarrays-with-majority-element-ii/) | Hard |
@@ -233,6 +234,7 @@ I have started Solving DSA Questions Again ! :)
 | [3691-maximum-total-subarray-value-ii](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3691-maximum-total-subarray-value-ii/) | Hard |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
@@ -655,6 +657,7 @@ I have started Solving DSA Questions Again ! :)
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3622-check-divisibility-by-digit-sum-and-product/) | Easy |
 | [3629-minimum-jumps-to-reach-end-via-prime-teleportation](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3629-minimum-jumps-to-reach-end-via-prime-teleportation/) | Medium |
 | [3700-number-of-zigzag-arrays-ii](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3700-number-of-zigzag-arrays-ii/) | Hard |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3751-total-waviness-of-numbers-in-range-i/) | Medium |
 | [3753-total-waviness-of-numbers-in-range-ii](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3753-total-waviness-of-numbers-in-range-ii/) | Hard |
@@ -955,6 +958,7 @@ I have started Solving DSA Questions Again ! :)
 | [3661-maximum-walls-destroyed-by-robots](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3661-maximum-walls-destroyed-by-robots/) | Hard |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3731-find-missing-elements](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3731-find-missing-elements/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
 ## Bucket Sort
