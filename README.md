@@ -630,6 +630,7 @@ I have started Solving DSA Questions Again ! :)
 | [0564-find-the-closest-palindrome](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/0564-find-the-closest-palindrome/) | Hard |
 | [0628-maximum-product-of-three-numbers](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0640-solve-the-equation](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/0640-solve-the-equation/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0780-reaching-points](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/0780-reaching-points/) | Hard |
 | [0788-rotated-digits](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/0788-rotated-digits/) | Medium |
 | [0877-stone-game](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/0877-stone-game/) | Medium |
@@ -814,6 +815,7 @@ I have started Solving DSA Questions Again ! :)
 | [0199-binary-tree-right-side-view](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0437-path-sum-iii](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/0437-path-sum-iii/) | Medium |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/0590-n-ary-tree-postorder-traversal/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/1254-number-of-closed-islands/) | Medium |
@@ -838,6 +840,7 @@ I have started Solving DSA Questions Again ! :)
 | [0393-utf-8-validation](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/0393-utf-8-validation/) | Medium |
 | [0397-integer-replacement](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/0397-integer-replacement/) | Medium |
 | [0476-number-complement](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/0476-number-complement/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0784-letter-case-permutation](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/0784-letter-case-permutation/) | Medium |
 | [0996-number-of-squareful-arrays](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/0996-number-of-squareful-arrays/) | Hard |
 | [1009-complement-of-base-10-integer](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/1009-complement-of-base-10-integer/) | Easy |
@@ -1082,6 +1085,7 @@ I have started Solving DSA Questions Again ! :)
 | ------- | ------- |
 | [0199-binary-tree-right-side-view](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0301-remove-invalid-parentheses](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/0301-remove-invalid-parentheses/) | Hard |
+| [0672-bulb-switcher-ii](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
