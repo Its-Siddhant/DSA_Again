@@ -186,6 +186,7 @@ I have started Solving DSA Questions Again ! :)
 | [3742-maximum-path-score-in-a-grid](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3742-maximum-path-score-in-a-grid/) | Medium |
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3761-minimum-absolute-distance-between-mirror-pairs/) | Medium |
 | [3838-weighted-word-mapping](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3838-weighted-word-mapping/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 | [3875-construct-uniform-parity-array-i](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
@@ -409,6 +410,7 @@ I have started Solving DSA Questions Again ! :)
 | [3614-process-string-with-special-operations-ii](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3614-process-string-with-special-operations-ii/) | Hard |
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3653-xor-after-range-multiplication-queries-i/) | Medium |
 | [3838-weighted-word-mapping](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3838-weighted-word-mapping/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
 ## Two Pointers
@@ -592,6 +594,7 @@ I have started Solving DSA Questions Again ! :)
 | [3737-count-subarrays-with-majority-element-i](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3739-count-subarrays-with-majority-element-ii/) | Hard |
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3761-minimum-absolute-distance-between-mirror-pairs/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3934-smallest-unique-subarray](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3934-smallest-unique-subarray/) | Hard |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
 ## Counting
@@ -982,6 +985,7 @@ I have started Solving DSA Questions Again ! :)
 | [3727-maximum-alternating-sum-of-squares](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3731-find-missing-elements](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3731-find-missing-elements/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
 ## Bucket Sort
