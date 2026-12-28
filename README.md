@@ -196,6 +196,7 @@ I have started Solving DSA Questions Again ! :)
 | [3903-smallest-stable-index-i](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3904-smallest-stable-index-ii/) | Medium |
 | [3934-smallest-unique-subarray](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3934-smallest-unique-subarray/) | Hard |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
@@ -781,6 +782,7 @@ I have started Solving DSA Questions Again ! :)
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) | Medium |
 | [3903-smallest-stable-index-i](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3904-smallest-stable-index-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/jainsiddhantofficial/DSA_Again/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
